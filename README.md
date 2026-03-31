@@ -1,6 +1,6 @@
 # Nemotron Assistant
 
-A lightweight AI chat assistant built with Flask and LangChain, powered by the **Nvidia Nemotron** model via OpenRouter. It returns structured JSON responses including a reply, a summary, and a sentiment score for each message.
+A lightweight AI chat assistant built with Flask and LangChain, powered by the **Nvidia Nemotron** model via OpenRouter.
 
 ---
 
@@ -41,8 +41,7 @@ Then open [http://localhost:5000](http://localhost:5000) in your browser.
 │   ├── config.py           # All configuration (model, API, etc.)
 │   └── system_prompt.md    # System prompt loaded at startup
 ├── ai/
-│   ├── chain.py            # LangChain chain (model + prompt + parser)
-│   └── schemas.py          # Pydantic response schema
+│   └── chain.py            # LangChain chain (model + prompt + parser)
 ├── routes/
 │   └── generate.py         # HTTP route handlers
 ├── static/                 # CSS and JS
@@ -76,6 +75,3 @@ Browse available models at [openrouter.ai/models](https://openrouter.ai/models).
 
 Edit [`config/system_prompt.md`](config/system_prompt.md) — plain markdown, no code change needed. The file is read once at startup.
 
-### Changing the response schema
-
-Edit [`ai/schemas.py`](ai/schemas.py) to add, remove, or rename fields in the structured JSON response returned by the model.
